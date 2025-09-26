@@ -1,0 +1,12 @@
+@startuml
+actor Actor as Foo
+Participant       Actor       as Foo1
+Participant       Actor       as Foo2
+
+database    Database    as Foo5
+
+Foo -> Foo1 : click
+
+Foo -> Foo5 : To database
+
+@enduml
